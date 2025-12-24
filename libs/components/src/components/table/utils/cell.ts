@@ -1,4 +1,4 @@
-import type { TCell, TCellSpan, TCellSpanText, TCellText } from '@comp/components/table/utils/models';
+import type { TCell, TCellSpan, TCellSpanText, TCellText } from '@comp/components/table/models/cells';
 import { parse } from '@comp/utils/date';
 
 export const getCellValue = (cell: TCell | TCellSpan, isText: boolean = false): string => {

@@ -21,7 +21,7 @@
 
 <script setup lang="ts" generic="T">
 import { ref } from 'vue';
-import type { TPortalBase } from '@comp/components/portal-table/utils/models';
+import type { TPortalBase } from '@comp/components/portal-table/models/table';
 
 defineProps<{
   table: TPortalBase<T>;

@@ -28,7 +28,7 @@
 
 <script setup lang="ts">
 import { nextTick, ref, watch, computed } from 'vue';
-import type { TTableBase } from '@comp/components/table/utils/models';
+import type { TTableBase } from '@comp/components/table/models/table';
 import AppTableBase from '@comp/components/table/AppTableBase.vue';
 import AppTableBaseHeader from '@comp/components/table/AppTableBaseHeader.vue';
 import { useTableColumnSticknessStatus } from '@comp/tables/hooks/useTableColumnSticknessStatus';

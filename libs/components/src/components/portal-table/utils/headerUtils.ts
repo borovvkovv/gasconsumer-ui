@@ -1,11 +1,9 @@
-import { getFirst, replaceItemInArrayByIndex } from '@comp/utils/array';
-import {
-  type TColumnControl,
-  type TPortalHeaderCell,
-  type TPortalHeaderRow,
-  DEFAULT_MIN_WIDTH_PX,
-  type BaseColumnSetting,
-} from '@comp/components/portal-table/utils/models';
+import { replaceItemInArrayByIndex } from '@comp/utils/array';
+import type { TPortalHeaderRow } from '@comp/components/portal-table/models/rows';
+import { DEFAULT_MIN_WIDTH_PX } from '@comp/components/portal-table/models/table';
+import type { TColumnControl } from '@comp/components/portal-table/models/column-controls';
+import type { BaseColumnSetting } from '@comp/components/portal-table/models/columns';
+import type { TPortalHeaderCell } from '@comp/components/portal-table/models/cells';
 
 /**
  * Получить имя столбца. В случаях, когда ячейка шапки таблциы содержит только иконку, небоходимо считывать параметр "stubText" у ячейки

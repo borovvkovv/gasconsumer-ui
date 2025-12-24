@@ -27,10 +27,10 @@ import {
 import type {
   IPortalTableFilterRef,
   IPortalTableFilterProps,
-  ColumnFilterDateRangeForm,
   TColumnControlFilterDateRange,
-  QueryParam,
-} from '../utils/models';
+} from '../models/column-controls';
+import type { QueryParam } from '../models/table';
+import type { ColumnFilterDateRangeForm } from '../models/filter-forms';
 
 const props = defineProps<IPortalTableFilterProps<TColumnControlFilterDateRange>>();
 

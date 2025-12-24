@@ -59,10 +59,11 @@
 import { computed, ref } from 'vue';
 import { equalsOrIncludes } from '@comp/utils/array';
 import { compareByKey } from '@comp/utils/compare';
-import type { ColumnSetting, TPortalRow } from '@comp/components/portal-table/utils/models';
+import type { ColumnSetting } from '@comp/components/portal-table/models/columns';
+import type { TPortalRow } from '@comp/components/portal-table/models/rows';
 import PortalTableBaseRowActions from '@comp/components/portal-table/PortalTableBaseRowActions.vue';
 import AppTableBaseCell from '@comp/components/table/AppTableBaseCell.vue';
-import type { TCellSorted } from '@comp/components/table/utils/models';
+import type { TCellSorted } from '@comp/components/table/models/cells';
 import { getTableRowWithNewCell } from '@comp/components/table/utils';
 import PortalTableRowPopup from '@comp/components/portal-table/PortalTableRowPopup.vue';
 import { getColumnSettingIndexByColumnIndex } from './utils';

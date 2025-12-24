@@ -18,7 +18,7 @@
 </template>
 
 <script setup lang="ts" generic="T">
-import type { TRowActionsSection } from '@comp/components/portal-table/utils/models';
+import type { TRowActionsSection } from '@comp/components/portal-table/models/rows';
 import PortalTableBaseRowAction from '@comp/components/portal-table/PortalTableBaseRowAction.vue';
 
 defineProps<{

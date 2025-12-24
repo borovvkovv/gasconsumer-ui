@@ -38,7 +38,8 @@
 </template>
 
 <script setup lang="ts">
-import type { TRow, TTableData } from '@comp/components/table/utils/models';
+import type { TTableData } from '@comp/components/table/models/table';
+import type { TRow } from '@comp/components/table/models/rows';
 import AppTableDataBody from '@comp/components/table/AppTableDataBody.vue';
 import { computed, ref, watch } from 'vue';
 import AppTableBase from '@comp/components/table/AppTableBase.vue';

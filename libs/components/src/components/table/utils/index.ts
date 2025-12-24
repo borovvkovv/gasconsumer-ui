@@ -1,8 +1,8 @@
-import type { TPortalRow } from '@comp/components/portal-table/utils/models';
-import type { TRow } from './models';
+import type { TPortalRow } from '@comp/components/portal-table/models/rows';
 import type { BasePopupRef } from '@comp/components/popup/utils/models';
 import type { Point } from 'chart.js';
 import { computed, ref, unref, watch, type MaybeRef } from 'vue';
+import type { TRow } from '@comp/components/table/models/rows';
 
 export const getTableRowWithNewCell = <T>(
   row: TRow | TPortalRow<T>,

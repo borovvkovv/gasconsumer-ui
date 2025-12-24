@@ -19,7 +19,7 @@
 import { computed, ref, unref } from 'vue';
 import { useRouter } from 'vue-router';
 import { IconName } from '@comp/components/icons/utils/models';
-import type { IPortalTableFilterRef, TColumnControlFilterNumberRange } from '../utils/models';
+import type { IPortalTableFilterRef, TColumnControlFilterNumberRange } from '../models/column-controls';
 import ColumnFilterBase from './ColumnFilterBase.vue';
 import FilterNumberRange from '../filters/FilterNumberRange.vue';
 import { getNumberRangeFromUrl } from '../utils/filterNumberRangeUtils';

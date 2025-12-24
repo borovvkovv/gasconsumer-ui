@@ -7,9 +7,10 @@
 
 <script setup lang="ts" generic="T">
 import { computed, watch } from 'vue';
-import type { TPortalHeaderCellCheckBox, TPortalRow } from '@comp/components/portal-table/utils/models';
+import type { TPortalRow } from '@comp/components/portal-table/models/rows';
+import type { TPortalHeaderCellCheckBox } from '@comp/components/portal-table/models/cells';
 import AppTableCellCheckBox from '@comp/components/table/cells/AppTableCellCheckBox.vue';
-import type { TCellCheckBox } from '@comp/components/table/utils/models';
+import type { TCellCheckBox } from '@comp/components/table/models/cells';
 import { checkAnyCheckBoxesOnRowsChecked, isAllCheckBoxesOnRowsChecked } from '../utils/checkBoxCellUtils';
 
 const headerCellCheckBox = defineModel<TPortalHeaderCellCheckBox<T>>('headerCellCheckBox', { required: true });

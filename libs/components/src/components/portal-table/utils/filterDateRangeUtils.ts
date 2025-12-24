@@ -2,11 +2,9 @@ import { unref, type MaybeRef } from 'vue';
 import type { Router } from 'vue-router';
 import { getFirst } from '@comp/utils/array';
 import { makeMsDate, parseMsDate } from '@comp/utils/date';
-import {
-  type ColumnFilterDateRangeForm,
-  type TColumnControlFilterDateRange,
-} from '@comp/components/portal-table/utils/models';
-import { type QueryParam } from '@comp/components/portal-table/utils/models';
+import type { ColumnFilterDateRangeForm } from '@comp/components/portal-table/models/filter-forms';
+import type { TColumnControlFilterDateRange } from '@comp/components/portal-table/models/column-controls';
+import type { QueryParam } from '@comp/components/portal-table/models/table';
 import { getQueryParamByKey } from '@comp/components/portal-table/utils/queryParamUtils';
 
 /**

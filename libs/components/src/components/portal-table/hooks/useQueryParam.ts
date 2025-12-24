@@ -1,7 +1,8 @@
 import { computed, ref, watch } from 'vue';
 import type { Router } from 'vue-router';
-import type { QueryParam, TColumnControlFilterSingleCommon } from '../utils/models';
 import { addQueryParamToUrl, getQueryParamByKey } from '../utils/queryParamUtils';
+import type { QueryParam } from '../models/table';
+import type { TColumnControlFilterSingleCommon } from '../models//column-controls';
 
 /**
  * Работа с параметрами URL

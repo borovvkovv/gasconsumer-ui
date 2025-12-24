@@ -15,7 +15,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TRow } from '@comp/components/table/utils/models';
+import type { TRow } from '@comp/components/table/models/rows';
 import AppTableBaseRow from '@comp/components/table/AppTableBaseRow.vue';
 
 defineProps<{

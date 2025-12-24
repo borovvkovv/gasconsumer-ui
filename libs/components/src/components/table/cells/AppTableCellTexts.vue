@@ -26,7 +26,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TCellTexts } from '@comp/components/table/utils/models';
+import type { TCellTexts } from '@comp/components/table/models/cells';
 import { LinksStyles } from '@comp/components/app-link/utils/models';
 import AppLink from '@comp/components/app-link/AppLink.vue';
 

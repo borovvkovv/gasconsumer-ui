@@ -17,7 +17,7 @@
 import { ref } from 'vue';
 import type { Point } from 'chart.js';
 import { replaceItemInArray } from '@comp/utils/array';
-import type { ColumnSetting } from '@comp/components/portal-table/utils/models';
+import type { ColumnSetting } from '@comp/components/portal-table/models/columns';
 
 const props = defineProps<{
   columnSettings: ColumnSetting[];

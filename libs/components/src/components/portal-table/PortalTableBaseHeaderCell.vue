@@ -84,19 +84,21 @@
 import { computed, ref } from 'vue';
 import AppTableCellText from '@comp/components/table/cells/AppTableCellText.vue';
 import AppTableCellIcon from '@comp/components/table/cells/AppTableCellIcon.vue';
+import type { QueryParam } from '@comp/components/portal-table/models/table';
 import type {
-  QueryParam,
   TColumnControl,
-  TColumnControlFilterExpose,
   TColumnControlFilterNumberRange,
   TColumnControlFilterSelect,
   TColumnControlFilterSwitchMultiSelect,
   TColumnControlFilterSwitchSelect,
   TColumnControlSort,
+} from '@comp/components/portal-table/models/column-controls';
+import type {
+  TColumnControlFilterExpose,
   TColumnControlSortExpose,
-  TPortalHeaderCell,
-  TPortalRow,
-} from '@comp/components/portal-table/utils/models';
+} from '@comp/components/portal-table/models/filter-forms';
+import type { TPortalHeaderCell } from '@comp/components/portal-table/models/cells';
+import type { TPortalRow } from '@comp/components/portal-table/models/rows';
 import ColumnFilterSelectSwitch from '@comp/components/portal-table/column-controls/ColumnFilterSelectSwitch.vue';
 import ColumnFilterNumberRange from '@comp/components/portal-table/column-controls/ColumnFilterNumberRange.vue';
 import ColumnFilterSelect from '@comp/components/portal-table/column-controls/ColumnFilterSelect.vue';

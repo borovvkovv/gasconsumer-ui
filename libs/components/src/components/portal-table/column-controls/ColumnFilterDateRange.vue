@@ -19,7 +19,7 @@
 import { computed, onMounted, ref, unref } from 'vue';
 import { useRouter } from 'vue-router';
 import { IconName } from '@comp/components/icons/utils/models';
-import type { IPortalTableFilterRef, TColumnControlFilterDateRange } from '../utils/models';
+import type { IPortalTableFilterRef, TColumnControlFilterDateRange } from '../models/column-controls';
 import ColumnFilterBase from './ColumnFilterBase.vue';
 import { getDateRangeFromQueryParams, getInitialQueryParams } from '../utils/filterDateRangeUtils';
 import FilterDateRange from '../filters/FilterDateRange.vue';

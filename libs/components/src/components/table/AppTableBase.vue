@@ -14,7 +14,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TTableBase } from '@comp/components/table/utils/models';
+import type { TTableBase } from '@comp/components/table/models/table';
 import { ref } from 'vue';
 
 defineProps<{

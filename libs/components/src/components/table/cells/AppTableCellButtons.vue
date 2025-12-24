@@ -13,7 +13,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TCellButton } from '@comp/components/table/utils/models';
+import type { TCellButton } from '@comp/components/table/models/cells';
 import TextButton from '@comp/components/buttons/TextButton.vue';
 
 defineProps<{

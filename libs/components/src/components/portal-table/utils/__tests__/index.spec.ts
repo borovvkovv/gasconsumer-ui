@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
 import { getColumnIndexByHeaderCellIndex } from '@comp/components/portal-table/utils';
-import type { TPortalHeaderCell } from '@comp/components/portal-table/utils/models';
+import type { TPortalHeaderCell } from '@comp/components/portal-table/models/cells';
 
 describe('Функции PortalTable', () => {
   test.each([

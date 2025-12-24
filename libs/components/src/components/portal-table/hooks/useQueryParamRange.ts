@@ -1,6 +1,7 @@
 import { ref, watch } from 'vue';
 import type { Router } from 'vue-router';
-import type { QueryParam, TColumnControlFilterRangeCommon } from '@comp/components/portal-table/utils/models';
+import type { QueryParam } from '@comp/components/portal-table/models/table';
+import type { TColumnControlFilterRangeCommon } from '@comp/components/portal-table/models/column-controls';
 import { addQueryParamToUrl, getQueryParamByKey } from '../utils/queryParamUtils';
 
 /**

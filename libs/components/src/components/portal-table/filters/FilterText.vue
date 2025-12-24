@@ -15,13 +15,13 @@ import { useRouter } from 'vue-router';
 import { useVuelidate, type ValidationArgs } from '@vuelidate/core';
 import { Size } from '@comp/enums';
 import BaseSimpleInput from '@comp/components/inputs/BaseSimpleInput.vue';
-import {
-  type ColumnFilterTextForm,
-  type IPortalTableFilterProps,
-  type IPortalTableFilterRef,
-  type QueryParam,
-  type TColumnControlFilterText,
-} from '@comp/components/portal-table/utils/models';
+import type {
+  IPortalTableFilterProps,
+  IPortalTableFilterRef,
+  TColumnControlFilterText,
+} from '@comp/components/portal-table/models/column-controls';
+import type { QueryParam } from '@comp/components/portal-table/models/table';
+import type { ColumnFilterTextForm } from '@comp/components/portal-table/models/filter-forms';
 import { getQueryParamValueAsString } from '@comp/components/portal-table/utils/queryParamUtils';
 
 const props = defineProps<IPortalTableFilterProps<TColumnControlFilterText>>();

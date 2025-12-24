@@ -51,13 +51,13 @@ import { helpers } from '@vuelidate/validators';
 import { createGuid } from '@comp/utils/guid';
 import AppRadiobutton from '@comp/components/inputs/AppRadiobutton.vue';
 import MultiSelect from '@comp/components/selects/MultiSelect.vue';
-import {
-  type IPortalTableFilterProps,
-  type TColumnControlFilterSwitchMultiSelect,
-  type ColumnFilterSwitchMultiSelectForm,
-  type IPortalTableFilterRef,
-  type QueryParam,
-} from '../utils/models';
+import type {
+  IPortalTableFilterProps,
+  TColumnControlFilterSwitchMultiSelect,
+  IPortalTableFilterRef,
+} from '../models/column-controls';
+import type { QueryParam } from '../models/table';
+import type { ColumnFilterSwitchMultiSelectForm } from '../models/filter-forms';
 import { useFilterOptions } from '../utils';
 import {
   getColumnControlOptionsForMultiSelect,

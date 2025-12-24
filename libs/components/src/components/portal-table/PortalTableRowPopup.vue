@@ -10,7 +10,7 @@
 import { ref } from 'vue';
 import { getMidPointOfElement } from '@comp/components/popup/utils';
 import AppTableBaseTextPopup from '@comp/components/table/AppTableBaseTextPopup.vue';
-import type { TPortalRowPopup } from './utils/models';
+import type { TPortalRowPopup } from './models/rows';
 
 defineProps<{
   popup: TPortalRowPopup;

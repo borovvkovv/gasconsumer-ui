@@ -17,7 +17,8 @@
 import { replaceItemInArrayByIndex } from '@comp/utils/array';
 import PortalTableBaseRow from '@comp/components/portal-table/PortalTableBaseRow.vue';
 import type { TPortalTableModelRows } from '@comp/components/portal-table-model/utils/models';
-import type { ColumnSetting, TPortalRow } from '@comp/components/portal-table/utils/models';
+import type { ColumnSetting } from '@comp/components/portal-table/models/columns';
+import type { TPortalRow } from '@comp/components/portal-table/models/rows';
 
 const props = defineProps<{
   modelValue: TPortalTableModelRows<T>;

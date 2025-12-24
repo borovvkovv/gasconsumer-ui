@@ -22,7 +22,7 @@ import { IconName } from '@comp/components/icons/utils/models';
 import ColumnFilterBase from './ColumnFilterBase.vue';
 import FilterSelectSwitch from '../filters/FilterSelectSwitch.vue';
 import { getColumnControlOption, useFilterOptions } from '../utils';
-import type { TColumnControlFilterSwitchSelect, IPortalTableFilterRef } from '../utils/models';
+import type { TColumnControlFilterSwitchSelect, IPortalTableFilterRef } from '../models/column-controls';
 import { useQueryParam } from '../hooks/useQueryParam';
 
 const props = defineProps<{

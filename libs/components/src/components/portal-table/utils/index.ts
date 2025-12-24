@@ -3,16 +3,17 @@ import type { Router } from 'vue-router';
 import { SortType } from '@comp/utils/compare';
 import { equalsOrIncludes } from '@comp/utils/array';
 import type { ISelectItem } from '@comp/components/selects/utils/models';
-import {
-  type ColumnSetting,
-  type TPortalHeaderCell,
-  type TPortalHeaderRow,
-  type IPortalTableFilterRef,
-  type PortalTableFilterInfo,
-  type PortalTableFilter,
-  type ISelectedOption,
-} from '@comp/components/portal-table/utils/models';
-import { type QueryParam, type TColumnControlFilterSingleCommon } from '@comp/components/portal-table/utils/models';
+import type {
+  IPortalTableFilterRef,
+  PortalTableFilterInfo,
+  PortalTableFilter,
+  ISelectedOption,
+} from '@comp/components/portal-table/models/column-controls';
+import type { ColumnSetting } from '@comp/components/portal-table/models/columns';
+import type { TPortalHeaderCell } from '@comp/components/portal-table/models/cells';
+import type { TPortalHeaderRow } from '@comp/components/portal-table/models/rows';
+import type { QueryParam } from '@comp/components/portal-table/models/table';
+import type { TColumnControlFilterSingleCommon } from '@comp/components/portal-table/models/column-controls';
 import { getSelectItemsWithUniqueTitles } from '@comp/components/selects/utils';
 import {
   getHeaderCellTitle,

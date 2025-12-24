@@ -48,7 +48,7 @@ import type {
   IPortalTableFilterProps,
   IPortalTableFilterRef,
   PortalTableFilter,
-} from '@comp/components/portal-table/utils/models';
+} from '@comp/components/portal-table/models/column-controls';
 import { computed, ref, unref } from 'vue';
 import FilterNumberRange from '@comp/components/portal-table/filters/FilterNumberRange.vue';
 import FilterSelect from '@comp/components/portal-table/filters/FilterSelect.vue';

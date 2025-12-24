@@ -30,7 +30,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TRow } from '@comp/components/table/utils/models';
+import type { TRow } from '@comp/components/table/models/rows';
 import AppTableBaseCell from '@comp/components/table/AppTableBaseCell.vue';
 import { getTableRowWithNewCell } from '@comp/components/table/utils';
 

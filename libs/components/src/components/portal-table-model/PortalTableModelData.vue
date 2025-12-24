@@ -35,7 +35,7 @@ import type {
   TPortalTableModel,
   TPortalTableModelRows,
 } from '@comp/components/portal-table-model/utils/models';
-import type { TPortalHeaderRow, TPortalRow } from '@comp/components/portal-table/utils/models';
+import type { TPortalHeaderRow, TPortalRow } from '@comp/components/portal-table/models/rows';
 import { headerCellsToColumnSettings } from '@comp/components/portal-table/utils';
 
 const props = defineProps<PortalTableModelProps<T>>();

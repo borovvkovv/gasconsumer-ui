@@ -17,7 +17,7 @@
 </template>
 
 <script setup lang="ts" generic="T">
-import type { AppTableModelProps, TTableModel } from '@comp/components/table/utils/models';
+import type { AppTableModelProps, TTableModel } from '@comp/components/table/models/table';
 import { computed, onMounted, ref, useAttrs, nextTick } from 'vue';
 import TableModelState from '@comp/components/table/TableModelState.vue';
 import AppTableModelData from '@comp/components/table/AppTableModelData.vue';

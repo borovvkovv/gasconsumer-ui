@@ -7,7 +7,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TCellInput } from '@comp/components/table/utils/models';
+import type { TCellInput } from '@comp/components/table/models/cells';
 import BaseInput from '@comp/components/inputs/BaseInput.vue';
 import { computed, ref, watch } from 'vue';
 

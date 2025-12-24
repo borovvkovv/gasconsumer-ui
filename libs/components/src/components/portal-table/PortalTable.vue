@@ -8,7 +8,7 @@
 
 <script setup lang="ts" generic="T">
 import { computed, ref, useAttrs } from 'vue';
-import type { TPortalData, PortalTableProps, PortalTableDataRef } from '@comp/components/portal-table/utils/models';
+import type { TPortalData, PortalTableProps, PortalTableDataRef } from '@comp/components/portal-table/models/table';
 import PortalTableData from '@comp/components/portal-table/PortalTableData.vue';
 
 const props = withDefaults(defineProps<PortalTableProps<T>>(), {

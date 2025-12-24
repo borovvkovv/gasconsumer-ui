@@ -42,7 +42,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TCell } from '@comp/components/table/utils/models';
+import type { TCell } from '@comp/components/table/models/cells';
 import { computed } from 'vue';
 import AppTableCellText from '@comp/components/table/cells/AppTableCellText.vue';
 import AppTableCellTexts from '@comp/components/table/cells/AppTableCellTexts.vue';

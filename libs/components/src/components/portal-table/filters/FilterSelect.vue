@@ -21,13 +21,13 @@ import { useVuelidate, type ValidationArgs } from '@vuelidate/core';
 import { Size } from '@comp/enums';
 import SimpleSelect from '@comp/components/selects/SimpleSelect.vue';
 import { getColumnControlOption, useFilterOptions } from '../utils';
-import {
-  type ColumnFilterSelectForm,
-  type TColumnControlFilterSelect,
-  type IPortalTableFilterProps,
-  type IPortalTableFilterRef,
-  type QueryParam,
-} from '../utils/models';
+import type {
+  TColumnControlFilterSelect,
+  IPortalTableFilterProps,
+  IPortalTableFilterRef,
+} from '../models/column-controls';
+import type { QueryParam } from '../models/table';
+import type { ColumnFilterSelectForm } from '../models/filter-forms';
 
 const props = defineProps<IPortalTableFilterProps<TColumnControlFilterSelect>>();
 

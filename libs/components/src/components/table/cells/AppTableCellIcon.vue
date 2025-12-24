@@ -8,7 +8,7 @@
 
 <script setup lang="ts">
 import AppIcon from '@comp/components/AppIcon.vue';
-import type { TCellIcon } from '@comp/components/table/utils/models';
+import type { TCellIcon } from '@comp/components/table/models/cells';
 
 defineProps<{
   cell: TCellIcon;

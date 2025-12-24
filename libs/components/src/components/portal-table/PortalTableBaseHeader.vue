@@ -63,13 +63,9 @@ import { computed, onMounted, ref } from 'vue';
 import { useTableHeaderSticknessStatus } from '@comp/tables/hooks/useTableHeaderSticknessStatus';
 import PortalTableBaseHeaderCell from './PortalTableBaseHeaderCell.vue';
 import PortalTableBaseHeaderDragger from './PortalTableBaseHeaderDragger.vue';
-import type {
-  PortalTableBaseHeaderCellRef,
-  QueryParam,
-  TPortalHeaderCell,
-  TPortalHeaderRow,
-  TPortalRow,
-} from './utils/models';
+import type { QueryParam } from './models/table';
+import type { PortalTableBaseHeaderCellRef, TPortalHeaderCell } from './models/cells';
+import type { TPortalHeaderRow, TPortalRow } from './models/rows';
 import {
   orderHeaderRow,
   resetHeaderCell,

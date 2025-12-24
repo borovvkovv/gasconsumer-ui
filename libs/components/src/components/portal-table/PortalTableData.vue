@@ -41,9 +41,8 @@ import type {
   PortalTableBaseHeaderRef,
   PortalTableProps,
   TPortalData,
-  TPortalHeaderRow,
-  TPortalRow,
-} from '@comp/components/portal-table/utils/models';
+} from '@comp/components/portal-table/models/table';
+import type { TPortalHeaderRow, TPortalRow } from '@comp/components/portal-table/models/rows';
 import TableState from '@comp/components/table/TableState.vue';
 import PortalTableDataBody from '@comp/components/portal-table/PortalTableDataBody.vue';
 import PortalTableBase from '@comp/components/portal-table/PortalTableBase.vue';

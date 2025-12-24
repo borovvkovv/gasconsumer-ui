@@ -26,7 +26,8 @@
 <script setup lang="ts" generic="T">
 import { computed, ref, unref } from 'vue';
 import { useRouter } from 'vue-router';
-import type { IPortalTableFilterRef, TPortalData, PortalTableFilter, PortalTableFilterInfo } from './utils/models';
+import type { TPortalData } from './models/table';
+import type { IPortalTableFilterRef, PortalTableFilter, PortalTableFilterInfo } from './models/column-controls';
 import { applyFilters } from './utils';
 import { getFilterInfoList } from './utils';
 import PortalTableModalSlider from './PortalTableModalSlider.vue';

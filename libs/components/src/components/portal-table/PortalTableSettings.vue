@@ -61,7 +61,8 @@ import PortalTableSetting from './PortalTableSetting.vue';
 import PortalTableModalSlider from './PortalTableModalSlider.vue';
 import PortalTableSettingSeparator from './PortalTableSettingSeparator.vue';
 import { columnSettingsToHeaderCells, headerCellsToColumnSettings, resetColumnQueryParamIfColumnHidden } from './utils';
-import type { ColumnSetting, TPortalData } from './utils/models';
+import type { ColumnSetting } from './models/columns';
+import type { TPortalData } from './models/table';
 
 const props = defineProps<{
   tableData: TPortalData<T>;

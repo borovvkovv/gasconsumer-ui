@@ -27,12 +27,12 @@ import type { IClickableIcon } from '@comp/components/inputs/utils/models';
 import BaseInput from '@comp/components/inputs/BaseInput.vue';
 import { getInitialNumberRangeForm, getNumberRangeFromUrl } from '../utils/filterNumberRangeUtils';
 import type {
-  ColumnFilterNumberRangeForm,
   IPortalTableFilterRef,
   IPortalTableFilterProps,
   TColumnControlFilterNumberRange,
-  QueryParam,
-} from '../utils/models';
+} from '../models/column-controls';
+import type { QueryParam } from '../models/table';
+import type { ColumnFilterNumberRangeForm } from '../models/filter-forms';
 
 const props = defineProps<IPortalTableFilterProps<TColumnControlFilterNumberRange>>();
 

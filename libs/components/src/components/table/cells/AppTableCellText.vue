@@ -7,7 +7,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TCellText } from '@comp/components/table/utils/models';
+import type { TCellText } from '@comp/components/table/models/cells';
 import AppTableText from './AppTableText.vue';
 
 defineProps<{

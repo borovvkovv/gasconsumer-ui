@@ -14,7 +14,8 @@
 </template>
 
 <script setup lang="ts" generic="T">
-import type { ColumnSetting, TPortalRow } from '@comp/components/portal-table/utils/models';
+import type { ColumnSetting } from '@comp/components/portal-table/models/columns';
+import type { TPortalRow } from '@comp/components/portal-table/models/rows';
 import PortalTableBaseRow from '@comp/components/portal-table/PortalTableBaseRow.vue';
 
 defineProps<{

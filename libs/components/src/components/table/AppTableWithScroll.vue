@@ -18,7 +18,7 @@
 
 <script setup lang="ts">
 import { computed, onMounted, ref, nextTick, useAttrs } from 'vue';
-import type { AppTableProps, TTableData } from '@comp/components/table/utils/models';
+import type { AppTableProps, TTableData } from '@comp/components/table/models/table';
 import TableState from '@comp/components/table/TableState.vue';
 import AppTableWithScrollData from '@comp/components/table/AppTableWithScrollData.vue';
 import { useStickyTableHeader } from '@comp/tables/hooks/useStickyTableHeader';

@@ -4,8 +4,8 @@ import type { ISelectItem } from '@comp/components/selects/utils/models';
 import {
   ColumnFilterMultiSelectSwitchState,
   type ColumnFilterSwitchMultiSelectForm,
-} from '@comp/components/portal-table/utils/models';
-import { type TColumnControlFilterSingleCommon } from '@comp/components/portal-table/utils/models';
+} from '@comp/components/portal-table/models/filter-forms';
+import { type TColumnControlFilterSingleCommon } from '@comp/components/portal-table/models/column-controls';
 
 /**
  * Преобразовать выбранные значения в строки для query-параметра фильтра с множественным выбором

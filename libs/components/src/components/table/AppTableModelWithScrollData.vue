@@ -39,7 +39,8 @@
 </template>
 
 <script setup lang="ts" generic="T">
-import type { TTableModel, TTableModelRows } from '@comp/components/table/utils/models';
+import type { TTableModel } from '@comp/components/table/models/table';
+import type { TTableModelRows } from '@comp/components/table/models/rows';
 import AppTableModelBody from '@comp/components/table/AppTableModelBody.vue';
 import { computed, ref, watch } from 'vue';
 import AppTableBase from '@comp/components/table/AppTableBase.vue';

@@ -3,7 +3,7 @@ import type { ISelectItem } from '@comp/components/selects/utils/models';
 import {
   ColumnFilterSelectSwitchState,
   type ColumnFilterSwitchSelectForm,
-} from '@comp/components/portal-table/utils/models';
+} from '@comp/components/portal-table/models/filter-forms';
 
 /**
  * Получить значение для query-параметра фильтра с выбором

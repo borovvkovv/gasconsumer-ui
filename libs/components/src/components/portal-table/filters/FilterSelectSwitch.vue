@@ -36,13 +36,13 @@ import { helpers } from '@vuelidate/validators';
 import { createGuid } from '@comp/utils/guid';
 import AppRadiobutton from '@comp/components/inputs/AppRadiobutton.vue';
 import SimpleSelect from '@comp/components/selects/SimpleSelect.vue';
-import {
-  type ColumnFilterSwitchSelectForm,
-  type TColumnControlFilterSwitchSelect,
-  type IPortalTableFilterProps,
-  type IPortalTableFilterRef,
-  type QueryParam,
-} from '../utils/models';
+import type {
+  TColumnControlFilterSwitchSelect,
+  IPortalTableFilterProps,
+  IPortalTableFilterRef,
+} from '../models/column-controls';
+import type { QueryParam } from '../models/table';
+import type { ColumnFilterSwitchSelectForm } from '../models/filter-forms';
 import { getColumnControlOption, useFilterOptions } from '../utils';
 import {
   getColumnFilterSwitchSelectRequireRule,

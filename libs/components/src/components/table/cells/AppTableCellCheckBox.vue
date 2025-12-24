@@ -3,7 +3,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TCellCheckBox } from '@comp/components/table/utils/models';
+import type { TCellCheckBox } from '@comp/components/table/models/cells';
 import AppCheckbox from '@comp/components/inputs/AppCheckbox.vue';
 import { computed } from 'vue';
 

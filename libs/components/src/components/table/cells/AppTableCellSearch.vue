@@ -7,7 +7,7 @@
 </template>
 
 <script setup lang="ts">
-import type { TCellSearchSpan } from '@comp/components/table/utils/models';
+import type { TCellSearchSpan } from '@comp/components/table/models/cells';
 import { TextColorType } from '@comp/components/selects/utils/models';
 import SearchResultSpan from '@comp/components/selects/SearchResultSpan.vue';
 

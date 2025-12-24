@@ -1,4 +1,5 @@
-import type { BasePortalTableProps, TPortalBase, TPortalRow } from '@comp/components/portal-table/utils/models';
+import type { BasePortalTableProps, TPortalBase } from '@comp/components/portal-table/models/table';
+import type { TPortalRow } from '@comp/components/portal-table/models/rows';
 
 export interface PortalTableModelProps<Model> extends BasePortalTableProps {
   modelValue: TPortalTableModel<Model>;

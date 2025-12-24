@@ -12,7 +12,7 @@ import { computed, nextTick } from 'vue';
 import AppIcon from '@comp/components/AppIcon.vue';
 import { IconName } from '@comp/components/icons/utils/models';
 import { SortOrderEnum } from '@comp/enums/sort-order';
-import { type TColumnControlSort } from '../utils/models';
+import { type TColumnControlSort } from '../models/column-controls';
 import { switchSortTypeToNext } from '../utils/sortColumnControlUtils';
 
 const props = defineProps<{

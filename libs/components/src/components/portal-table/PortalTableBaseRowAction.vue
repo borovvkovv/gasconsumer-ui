@@ -21,7 +21,7 @@
 <script setup lang="ts" generic="T">
 import { ref } from 'vue';
 import AppIcon from '@comp/components/AppIcon.vue';
-import type { TRowAction } from '@comp/components/portal-table/utils/models';
+import type { TRowAction } from '@comp/components/portal-table/models/rows';
 import AppTableCellTextPopup from '@comp/components/table/AppTableCellTextPopup.vue';
 
 defineProps<{

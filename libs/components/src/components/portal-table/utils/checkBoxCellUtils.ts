@@ -1,5 +1,5 @@
-import { type TPortalRow } from '@comp/components/portal-table/utils/models';
-import type { TCell, TCellCheckBox } from '@comp/components/table/utils/models';
+import { type TPortalRow } from '@comp/components/portal-table/models/rows';
+import type { TCell, TCellCheckBox } from '@comp/components/table/models/cells';
 
 /**
  * Получить все чекбокс-ячейки у строки

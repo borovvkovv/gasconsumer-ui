@@ -33,7 +33,7 @@
 </template>
 
 <script setup lang="ts">
-import type { THeaderRow } from '@comp/components/table/utils/models';
+import type { THeaderRow } from '@comp/components/table/models/rows';
 import { useTableHeaderSticknessStatus } from '@comp/tables/hooks/useTableHeaderSticknessStatus';
 import { onMounted, ref } from 'vue';
 

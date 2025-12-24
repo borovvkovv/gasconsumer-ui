@@ -19,12 +19,12 @@
 <script setup lang="ts" generic="T">
 import LinesSkeleton from '@comp/components/skeletons/LinesSkeleton.vue';
 import type { LineSkeletonProps } from '@comp/components/skeletons/utils/models';
-import type { AppTableProps } from '@comp/components/table/utils/models';
+import type { AppTableProps } from '@comp/components/table/models/table';
 import { computed, ref, useAttrs, watch } from 'vue';
 import { getLoadingConfig } from '@comp/components/table/utils/loading';
 import IconTextStub from '@comp/components/stubs/IconTextStub.vue';
 import { IconName } from '@comp/components/icons/utils/models';
-import type { PortalTableProps } from '@comp/components/portal-table/utils/models';
+import type { PortalTableProps } from '@comp/components/portal-table/models/table';
 
 const props = withDefaults(defineProps<AppTableProps | PortalTableProps<T>>(), {
   loadingConfig: undefined,

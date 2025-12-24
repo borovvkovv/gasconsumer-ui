@@ -18,7 +18,7 @@
 <script setup lang="ts" generic="T">
 import LinesSkeleton from '@comp/components/skeletons/LinesSkeleton.vue';
 import type { LineSkeletonProps } from '@comp/components/skeletons/utils/models';
-import type { AppTableModelProps } from '@comp/components/table/utils/models';
+import type { AppTableModelProps } from '@comp/components/table/models/table';
 import { computed, useAttrs, watch, ref } from 'vue';
 import { getTableModelLoadingConfig } from '@comp/components/table/utils/loading';
 import IconTextStub from '@comp/components/stubs/IconTextStub.vue';

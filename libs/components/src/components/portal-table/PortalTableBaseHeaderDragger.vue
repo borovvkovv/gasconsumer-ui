@@ -17,10 +17,8 @@
 import { ref } from 'vue';
 import { useThrottle } from '@comp/utils/useThrottle';
 import ModalWithSwipe from '@comp/components/modals/ModalWithSwipe.vue';
-import {
-  PORTAL_TABLE_COLUMN_THROTTLE_DRAGGING_MS,
-  type TPortalHeaderCell,
-} from '@comp/components/portal-table/utils/models';
+import { PORTAL_TABLE_COLUMN_THROTTLE_DRAGGING_MS } from '@comp/components/portal-table/models/table';
+import type { TPortalHeaderCell } from '@comp/components/portal-table/models/cells';
 
 const props = defineProps<{
   cell: TPortalHeaderCell<T>;

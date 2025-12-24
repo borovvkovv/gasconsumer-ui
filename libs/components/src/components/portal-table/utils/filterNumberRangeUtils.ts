@@ -1,8 +1,9 @@
 import type { Router } from 'vue-router';
 import { stringToNumber } from '@comp/utils/number';
 import { getFirst } from '@comp/utils/array';
-import { type TColumnControlFilterRangeCommon } from '@comp/components/portal-table/utils/models';
-import { type QueryParam, type ColumnFilterNumberRangeForm } from '@comp/components/portal-table/utils/models';
+import type { TColumnControlFilterRangeCommon } from '@comp/components/portal-table/models/column-controls';
+import type { ColumnFilterNumberRangeForm } from '@comp/components/portal-table/models/filter-forms';
+import type { QueryParam } from '@comp/components/portal-table/models/table';
 import { getQueryParamByKey } from '@comp/components/portal-table/utils/queryParamUtils';
 
 /**

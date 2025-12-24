@@ -20,7 +20,7 @@ import { computed } from 'vue';
 import AppIcon from '@comp/components/AppIcon.vue';
 import { IconName } from '@comp/components/icons/utils/models';
 import AppSwitcher from '@comp/components/inputs/AppSwitcher.vue';
-import type { ColumnSetting } from '@comp/components/portal-table/utils/models';
+import type { ColumnSetting } from '@comp/components/portal-table/models/columns';
 
 const props = defineProps<{
   modelValue: ColumnSetting;

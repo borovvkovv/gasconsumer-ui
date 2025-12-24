@@ -1,8 +1,10 @@
 import type { TPaddingClassNames } from '@comp/types/cssClasses';
-import type { TCell, TRow, TTableData, TTableModelRows } from '@comp/components/table/utils/models';
+import type { TCell } from '@comp/components/table/models/cells';
+import type { TRow, TTableModelRows } from '@comp/components/table/models/rows';
+import type { TTableData } from '@comp/components/table/models/table';
 import type { LineSkeletonProps } from '@comp/components/skeletons/utils/models';
 import type { TModifierText } from '@comp/components/modifiers';
-import type { TPortalData } from '@comp/components/portal-table/utils/models';
+import type { TPortalData } from '@comp/components/portal-table/models/table';
 import type { TPortalTableModelRows } from '@comp/components/portal-table-model/utils/models';
 
 const isPaddingY = (padding: TPaddingClassNames) => padding.startsWith('p-') || padding.startsWith('py-');

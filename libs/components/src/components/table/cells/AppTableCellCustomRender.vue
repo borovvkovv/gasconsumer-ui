@@ -1,7 +1,7 @@
 <template><root /></template>
 
 <script setup lang="ts">
-import type { TCellCustomRender } from '@comp/components/table/utils/models';
+import type { TCellCustomRender } from '@comp/components/table/models/cells';
 import { computed } from 'vue';
 
 const props = defineProps<{

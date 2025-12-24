@@ -1,7 +1,7 @@
 import { unref, type MaybeRef } from 'vue';
 import type { LocationQueryRaw, LocationQueryValueRaw, Router } from 'vue-router';
 import { getFirst } from '@comp/utils/array';
-import { type QueryParam } from '@comp/components/portal-table/utils/models';
+import type { QueryParam } from '@comp/components/portal-table/models/table';
 
 /**
  * Найти query-параметр в URL, и получить его значение в виде строки

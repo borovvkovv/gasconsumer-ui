@@ -19,7 +19,7 @@
 import { computed, ref, unref } from 'vue';
 import { useRouter } from 'vue-router';
 import { IconName } from '@comp/components/icons/utils/models';
-import type { IPortalTableFilterRef, TColumnControlFilterSwitchMultiSelect } from '../utils/models';
+import type { IPortalTableFilterRef, TColumnControlFilterSwitchMultiSelect } from '../models/column-controls';
 import ColumnFilterBase from './ColumnFilterBase.vue';
 import FilterMultiSelectSwitch from '../filters/FilterMultiSelectSwitch.vue';
 import { useFilterOptions } from '../utils';

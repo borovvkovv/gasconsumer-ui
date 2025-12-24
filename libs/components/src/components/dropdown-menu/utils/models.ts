@@ -13,7 +13,7 @@ import type {
 } from '@comp/components/modifiers';
 
 type TItemModifier = Extends<
-  ModifierAbstract,
+  ModifierAbstract<never>,
   {
     text?: TModifierText;
     textColor?: TModifierTextColor;
@@ -26,7 +26,7 @@ type TItemModifier = Extends<
 >;
 
 type TMenuModifier = Extends<
-  ModifierAbstract,
+  ModifierAbstract<never>,
   {
     text?: TModifierText;
     textColor?: TModifierTextColor;
